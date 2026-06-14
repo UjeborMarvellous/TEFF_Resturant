@@ -1,0 +1,13 @@
+{
+  "name": "teff-ristorante",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ristorante Teff - Ethiopian restaurant site with a Gemini-powered assistant",
+  "scripts": {
+    "dev": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
